@@ -1,0 +1,6 @@
+.DS_Store
+phase1/.DS_Store
+phase2/.DS_Store
+phase2-kit/
+__pycache__/
+*.pyc
